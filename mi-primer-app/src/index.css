@@ -54,6 +54,21 @@ button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
 }
 
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  background-color: white;
+}
+ul li{
+  list-style: none;
+  display: inline;
+  margin-right: 20px;
+  color: black; /* Cambia a un color visible */
+}
+
 @media (prefers-color-scheme: light) {
   :root {
     color: #213547;
