@@ -1,9 +1,13 @@
 
 
 import { useState } from 'react';
+import { dataContext } from '../Contexts/dataContext';
+import { useContext } from 'react';
 
 
 function Contador() {
+
+  const { data } = useContext(dataContext);
   const [count, setCount] = useState(0);
 
   const handleClick = () => {
@@ -14,7 +18,8 @@ function Contador() {
     <div className="contador-card">
       <h1>Contador con Estado</h1>
       <p>El valor actual es: {count}</p>
-      <button onClick={handleClick}>Incrementar</button>
+      <p>El valor de data por Context es: {data}</p>
+      <button onClick={handleClick}>Incrementar</button>      
     </div>
   );
 }

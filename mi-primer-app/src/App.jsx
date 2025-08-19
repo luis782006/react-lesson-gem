@@ -12,7 +12,7 @@ import FormularioConAPI from './componentes/Leccion-06/FormularioConApi';
 import ListaConActualizacion from './componentes/Leccion-07/ListaConActualizacion';
 import ListaConActualizacionUno from './componentes/Leccion-07.1/ListaConActualizacionUno'; // Importamos el componente ListaConActualizacionUno
 import { TemaProvider } from './componentes/Leccion-09/TemaContext';
-
+import { DataContextProvider } from './componentes/Contexts/dataContext';
 function App() {
   
   return (
@@ -29,8 +29,11 @@ function App() {
       </nav>
 
       <TemaProvider>
-      {/* Aquí es donde se renderizará el componente de la ruta actual */}
-      <Outlet />
+        <DataContextProvider>
+          {/* Aquí es donde se renderizará el componente de la ruta actual */}
+          <Contador />
+          <Outlet />
+        </DataContextProvider>
       </TemaProvider>
 
       {/* Aquí puedes incluir los componentes que quieras mostrar en todas las páginas */}
